@@ -9,7 +9,7 @@ export function HeroSection({ language }: { language: Language }) {
     <section id="home" className="dashboard-home scroll-mt-6">
       <div className="dashboard-hero">
         <div className="min-w-0">
-          <p className="section-kicker">{isEnglish ? 'Software engineer · Tunisia' : 'Ingénieur logiciel · Tunisie'}</p>
+          <p className="section-kicker">{isEnglish ? 'Software engineer · Doha, Qatar' : 'Ingénieur logiciel · Doha, Qatar'}</p>
           <h1>{isEnglish ? 'Build it once. Run it everywhere.' : 'Concevoir une fois. Déployer partout.'}</h1>
           <p>{isEnglish ? 'I turn ambitious ideas into reliable web, mobile and AI-powered products.' : 'Je transforme des idées ambitieuses en produits web, mobile et IA fiables.'}</p>
         </div>
