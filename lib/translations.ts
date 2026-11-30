@@ -30,7 +30,7 @@ export const translations = {
       sending: 'Sending…',
       success: 'Your message was sent successfully.',
       error: 'The message could not be sent. Please try again.',
-      location: 'Tunisia · Open to remote opportunities',
+      location: 'Doha, Qatar · Open to opportunities',
     },
     project: {
       overview: 'Overview',
@@ -79,7 +79,7 @@ export const translations = {
       sending: 'Envoi…',
       success: 'Votre message a été envoyé avec succès.',
       error: 'Le message n’a pas pu être envoyé. Veuillez réessayer.',
-      location: 'Tunisie · Ouvert aux opportunités à distance',
+      location: 'Doha, Qatar · Ouvert aux opportunités',
     },
     project: {
       overview: 'Vue d’ensemble',
