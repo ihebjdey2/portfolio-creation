@@ -100,6 +100,34 @@ export const skillCategories: SkillCategory[] = [
 
 export const experiences: Experience[] = [
   {
+    company: 'Kash Media',
+    role: { en: 'Software Engineer', fr: 'Ingénieur logiciel' },
+    period: '11/2025 – 11/2026',
+    summary: {
+      en: 'Contributed to digital platforms supporting online media operations and content publishing.',
+      fr: 'Contribution à des plateformes numériques dédiées aux activités médias en ligne et à la publication de contenu.',
+    },
+    highlights: {
+      en: ['Developed and improved web application features with a focus on usability, accessibility and performance.', 'Implemented backend functionality and API integrations for content management and data processing.', 'Improved responsiveness and cross-device compatibility, and troubleshot issues across digital services.'],
+      fr: ['Développement et amélioration de fonctionnalités web axées sur l’ergonomie, l’accessibilité et les performances.', 'Mise en place de fonctionnalités backend et d’intégrations API pour la gestion de contenu et le traitement des données.', 'Amélioration de la responsivité et de la compatibilité multi-appareils, et résolution de problèmes sur les services numériques.'],
+    },
+    technologies: ['JavaScript', 'Node.js', 'React.js', 'REST APIs', 'SQL', 'HTML5', 'CSS3', 'Git'],
+  },
+  {
+    company: 'INVEEP',
+    role: { en: 'Software Engineer', fr: 'Ingénieur logiciel' },
+    period: '06/2025 – 11/2025',
+    summary: {
+      en: 'Developed web and mobile applications using React.js, Node.js and Flutter.',
+      fr: 'Développement d’applications web et mobiles avec React.js, Node.js et Flutter.',
+    },
+    highlights: {
+      en: ['Designed REST APIs, implemented JWT authentication and managed PostgreSQL databases.', 'Improved application performance through debugging, SQL optimization and code reviews.'],
+      fr: ['Conception d’API REST, mise en place de l’authentification JWT et gestion de bases de données PostgreSQL.', 'Amélioration des performances par le débogage, l’optimisation SQL et les revues de code.'],
+    },
+    technologies: ['Node.js', 'Express.js', 'React.js', 'Flutter', 'PostgreSQL', 'REST APIs', 'JWT', 'Docker', 'Git'],
+  },
+  {
     company: 'INVEEP',
     role: { en: 'Full-Stack & Mobile Developer Intern / Final-Year Project', fr: 'Stagiaire développeur Full-Stack & Mobile / Projet de fin d’études' },
     period: '01/2025 – 06/2025',
