@@ -57,7 +57,7 @@ export function ProjectsSection({ language }: { language: Language }) {
         <article id="experience" className="dashboard-tile scroll-mt-6">
           <DashboardTitle icon={BriefcaseBusiness} title={isEnglish ? 'Experience' : 'Expérience'} description={isEnglish ? 'Roles where I shipped software.' : 'Mes expériences en développement.'} />
           <div className="experience-mini-list">
-            {experiences.slice(0, 3).map((experience) => <span key={`${experience.company}-${experience.period}`}><b>{experience.company}</b><small>{localize(experience.role, language)}</small><em>{experience.period}</em></span>)}
+            {experiences.map((experience) => <span key={`${experience.company}-${experience.period}`}><b>{experience.company}</b><small>{localize(experience.role, language)}</small><em>{experience.period}</em></span>)}
           </div>
         </article>
 
